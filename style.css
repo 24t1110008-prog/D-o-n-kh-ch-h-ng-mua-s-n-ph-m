@@ -1,0 +1,63 @@
+/* Background */
+
+.stApp {
+    background: linear-gradient(
+        to right,
+        #667eea,
+        #764ba2
+    );
+    color: white;
+}
+
+/* Title */
+
+h1 {
+    color: #ffffff;
+    text-align: center;
+    font-size: 42px !important;
+}
+
+/* Text */
+
+p {
+    font-size: 18px;
+    color: #f1f1f1;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"] {
+    background-color: #1e1e2f;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background-color: #00c6ff;
+    color: white;
+    font-size: 20px;
+    border-radius: 12px;
+    padding: 10px 20px;
+    border: none;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #0072ff;
+    transform: scale(1.03);
+}
+
+/* Success */
+
+.stSuccess {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Error */
+
+.stError {
+    border-radius: 10px;
+    padding: 10px;
+}
